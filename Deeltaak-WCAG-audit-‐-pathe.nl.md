@@ -54,8 +54,15 @@ Wanneer je op een drop down menu klikt, kun je hier door heen tabben, maar zodra
 ### Screen reader
 * Bij gebruik screen reader komt er wel een focus ring
 * Afbeeldingen hebben geen `alt` tag of precies dezelfde `alt` tag als de bijbehorende titel van het element
-* Aria-label toegepast bij slider, hier wordt 'previous' voorgelezen, hier staat ook een `aria-disabled="true"`
+* Aria-label toegepast bij slider, hier wordt 'previous' voorgelezen en staat ook een `aria-disabled="true"` maar er wordt geen `role` benoemd
 * Volgorde komt overeen met visuele volgorde - behalve bij de 4 kaarten onderaan de pagina hier wordt een andere volgorde toegepast
+* Veel `aria-hidden="true"` gebruikt, waar je wel met je keyboard tab overeen gaat (maar dit kun je dus niet/nauwelijks checken door het ontbreken van een focus ring)
+
+<img width="200" alt="image" src="https://github.com/user-attachments/assets/b9bc9709-28d7-41c1-9e94-000fa7054eb7">
+
+* De meeste afbeeldingen hebben een `alt`, maar een aantal ook niet: 
+
+<img width="200" alt="image" src="https://github.com/user-attachments/assets/3e7e8aea-9003-47a1-b125-b90fd55f94ce">
 
 
 ### Interactive elements
@@ -72,7 +79,7 @@ Headings worden niet goed toegepast:
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/39480043-7741-4c3d-91e0-3894b594872c">
 
-* Er wordt gebruik gemaakt van landmarks, in de HTML is o.a. een `header, nav, footer` terug te vinden
+* Er wordt gebruik gemaakt van landmarks, in de HTML is o.a. een `header, nav, footer` terug te vinden, maar er staan veel `div`s tussendoor, dus dit maakt het navigeren met keyboard en screenreader niet makkelijker
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/fbe2f066-cd26-458b-9a8a-d89fac61042a">
 
