@@ -1,5 +1,3 @@
-# Deeltaak WCAG audit - pathe.nl
-
 ## Lighthouse test
 
 ### Resultaat
@@ -46,3 +44,38 @@
 | Uses ARIA roles only on compatible elements | ARIA-rollen worden alleen gebruikt op compatibele elementen om de functionaliteit en toegankelijkheid te waarborgen |
 | Deprecated ARIA roles were not used | Verouderde ARIA-rollen zijn niet gebruikt om te zorgen voor actuele en correcte toegankelijkheid |
 | Image elements do not have [alt] attributes that are redundant text. | `alt` tekst is kort en beschrijvend en moet niet overlappen met eventuele tekst die bij de afbeelding staat |
+
+## Handmatige tests
+### Keyboard
+Er wordt geen highlight weergegeven en als gebruiker weet ik totaal niet waar ik ben. Wel beweegt de pagina mee met waar je je zou bevinden tijdens het tabben, maar ik weet alsnog niet waar ik me bevindt. 
+
+Wanneer je op een drop down menu klikt, kun je hier door heen tabben, maar zodra je door dit menu heen bent, ga je door naar de rest van de pagina, terwijl deze op dit moment niet zichtbaar is. 
+
+### Screen reader
+* Bij gebruik screen reader komt er wel een focus ring
+* Afbeeldingen hebben geen `alt` tag of precies dezelfde `alt` tag als de bijbehorende titel van het element
+* Aria-label toegepast bij slider, hier wordt 'previous' voorgelezen, hier staat ook een `aria-disabled="true"`
+* Volgorde komt overeen met visuele volgorde - behalve bij de 4 kaarten onderaan de pagina hier wordt een andere volgorde toegepast
+
+
+### Interactive elements
+* Screen reader leest 'link' voor, je weet dus wel dat je ergens op kunt klikken, hier de bijbehorende tekst voorgelezen
+* Visueel zou het wel duidelijk aangegeven kunnen worden wat een link is, want dit is nu gelijk aan andere koppen op de pagina. Hier wordt dit wel duidelijk aangegeven: 
+
+<img width="200" alt="image" src="https://github.com/user-attachments/assets/162f159b-b7d8-4680-9a91-3c823238730d">
+
+
+### Headings and landmarks
+Headings worden niet goed toegepast: 
+* `h1` ontbreekt
+* Geen logische semantische structuur toegepast: je zou in onderstaande afbeelding verwachten dat 'nieuws' bijvoorbeeld `h2` is en de koppen die onder `nieuws` vallen een heading hebben van een lager level, bijvoorbeeld `h3`. Echter is alles hier `h2`. * Je kunt tijdens het gebruiken van een screen reader dus niet eenvoudig door de content skippen
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/39480043-7741-4c3d-91e0-3894b594872c">
+
+* Er wordt gebruik gemaakt van landmarks, in de HTML is o.a. een `header, nav, footer` terug te vinden
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/fbe2f066-cd26-458b-9a8a-d89fac61042a">
+
+* `div` elementen hebben allemaal geen beschrijvende namen: 
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/8308baa2-3f20-4f33-8e58-9c68f6c76745">
