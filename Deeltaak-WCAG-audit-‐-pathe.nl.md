@@ -1,3 +1,5 @@
+## Deze website heb ik getest: [Pathé](https://www.pathe.nl/)
+
 ## Lighthouse test
 
 ### Resultaat
@@ -56,7 +58,7 @@ Wanneer je op een drop down menu klikt, kun je hier door heen tabben, maar zodra
 * Afbeeldingen hebben geen `alt` tag of precies dezelfde `alt` tag als de bijbehorende titel van het element
 * Aria-label toegepast bij slider, hier wordt 'previous' voorgelezen en staat ook een `aria-disabled="true"` maar er wordt geen `role` benoemd
 * Volgorde komt overeen met visuele volgorde - behalve bij de 4 kaarten onderaan de pagina hier wordt een andere volgorde toegepast
-* Veel `aria-hidden="true"` gebruikt, waar je wel met je keyboard tab overeen gaat (maar dit kun je dus niet/nauwelijks checken door het ontbreken van een focus ring)
+* Veel `aria-hidden="true"` gebruikt, ook over content waar ik wel op zou willen focussen (bv films in de slider) (maar dit kun je dus niet/nauwelijks checken door het ontbreken van een focus ring)
 
 <img width="200" alt="image" src="https://github.com/user-attachments/assets/b9bc9709-28d7-41c1-9e94-000fa7054eb7">
 
@@ -64,6 +66,7 @@ Wanneer je op een drop down menu klikt, kun je hier door heen tabben, maar zodra
 
 <img width="200" alt="image" src="https://github.com/user-attachments/assets/3e7e8aea-9003-47a1-b125-b90fd55f94ce">
 
+<img width="200" alt="image" src="https://github.com/user-attachments/assets/07ed7dd3-d6dc-41f8-9e23-b789d2373ae7">
 
 ### Interactive elements
 * Screen reader leest 'link' voor, je weet dus wel dat je ergens op kunt klikken, hier de bijbehorende tekst voorgelezen
